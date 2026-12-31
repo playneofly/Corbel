@@ -1,0 +1,5 @@
+{
+  "name": "Corbel",
+  "description": "BYOK AI software engineer workspace for Android with streaming tool use, diff approvals, code editor, change history, and GitHub REST sync.",
+  "requestFramePermissions": []
+}

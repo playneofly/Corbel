@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Corbel</string>
+    <string name="app_tagline">AI Software Engineer Workspace</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_providers">Providers</string>
+    <string name="nav_github">GitHub</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Common -->
+    <string name="action_new_project">New Project</string>
+    <string name="action_create">Create</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_approve">Approve</string>
+    <string name="action_reject">Reject</string>
+    <string name="action_revert">Revert</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_back">Back</string>
+    <string name="action_close">Close</string>
+    <string name="action_search">Search</string>
+    <string name="action_open">Open</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_send">Send</string>
+    <string name="action_copy">Copy</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="status_saved">Saved</string>
+    <string name="status_unsaved">Unsaved</string>
+    <string name="status_loading">Loading…</string>
+    <string name="status_connected">Connected</string>
+    <string name="status_not_configured">Key not set</string>
+
+    <!-- Home -->
+    <string name="home_recent_projects">Recent Projects</string>
+    <string name="home_no_projects_title">No projects yet</string>
+    <string name="home_no_projects_body">Create a blank workspace or import a repository from GitHub to start engineering with your own AI key.</string>
+    <string name="home_quick_setup">Workspace Setup</string>
+    <string name="home_ai_provider_label">AI Provider</string>
+    <string name="home_github_label">GitHub Token</string>
+    <string name="home_build_runner_label">Build Runner</string>
+    <string name="home_build_unavailable">Not available</string>
+    <string name="home_github_configured">Configured</string>
+    <string name="home_github_missing">Not connected</string>
+    <string name="home_files_count">%1$d files</string>
+    <string name="home_changes_count">%1$d changes</string>
+    <string name="home_view_all">View all</string>
+
+    <!-- Projects -->
+    <string name="projects_title">Projects</string>
+    <string name="projects_search_hint">Search projects…</string>
+    <string name="projects_empty">No matching projects.</string>
+    <string name="projects_delete_title">Delete project?</string>
+    <string name="projects_delete_message">This permanently deletes “%1$s”, its local files, chat sessions, and change history from this device.</string>
+    <string name="new_project_title">New Project</string>
+    <string name="new_project_name">Project name</string>
+    <string name="new_project_description">Description</string>
+    <string name="new_project_language">Language</string>
+    <string name="new_project_framework">Framework</string>
+    <string name="new_project_github_optional">Import from GitHub (optional)</string>
+    <string name="new_project_github_none">Start with local starter files</string>
+    <string name="new_project_pick_repo">Choose repository</string>
+    <string name="new_project_branch">Branch</string>
+    <string name="new_project_name_required">Enter a project name.</string>
+    <string name="new_project_importing">Importing repository…</string>
+    <string name="project_status_local">Local only</string>
+
+    <!-- Workspace -->
+    <string name="workspace_tab_chat">Chat</string>
+    <string name="workspace_tab_files">Files</string>
+    <string name="workspace_tab_editor">Editor</string>
+    <string name="workspace_menu_history">History</string>
+    <string name="workspace_menu_build">Build Console</string>
+    <string name="workspace_menu_preview">Preview</string>
+    <string name="workspace_menu_github">GitHub Sync</string>
+    <string name="workspace_chat_placeholder">Describe a change, ask to inspect files, or request a refactor…</string>
+    <string name="workspace_no_provider_title">Connect an AI provider first</string>
+    <string name="workspace_no_provider_body">Corbel uses your own API key. Configure Anthropic, OpenAI, Google Gemini, or an OpenAI-compatible endpoint in Providers.</string>
+    <string name="workspace_configure_provider">Configure Providers</string>
+    <string name="workspace_new_session">New chat</string>
+    <string name="workspace_select_model">Select model</string>
+    <string name="workspace_no_model">No model selected</string>
+    <string name="workspace_chat_empty">Ask Corbel to inspect, search, create, or edit files in this project. All file writes show a diff for approval first.</string>
+    <string name="workspace_tool_call">Tool call</string>
+    <string name="workspace_tool_running">Running…</string>
+    <string name="workspace_tool_done">Done</string>
+    <string name="workspace_tool_rejected">Rejected</string>
+    <string name="workspace_tool_error">Error</string>
+    <string name="workspace_pending_write">Proposed file change</string>
+    <string name="workspace_pending_create">Proposed new file</string>
+    <string name="workspace_pending_delete">Confirm file deletion</string>
+    <string name="workspace_pending_delete_body">The AI requested to permanently delete this file. Confirm to proceed or reject to keep it.</string>
+    <string name="workspace_iteration_limit">Reached the maximum of 15 tool loop iterations. Review changes or send a follow-up message to continue.</string>
+    <string name="workspace_streaming">Streaming…</string>
+    <string name="workspace_cancelled">Generation cancelled.</string>
+    <string name="workspace_applied_badge">Applied</string>
+    <string name="workspace_rejected_badge">Rejected</string>
+    <string name="workspace_tokens_used">Tokens: %1$d in / %2$d out</string>
+    <string name="workspace_edit_approval_note">Changes are never written to disk until you approve.</string>
+
+    <!-- Files -->
+    <string name="files_search_hint">Search files or text…</string>
+    <string name="files_new_file">New file</string>
+    <string name="files_new_folder">New folder</string>
+    <string name="files_empty">This folder is empty.</string>
+    <string name="files_path_label">Relative path</string>
+    <string name="files_rename_label">New name</string>
+    <string name="files_delete_title">Delete “%1$s”?</string>
+    <string name="files_delete_message">This removes the item from local project storage and logs the change in History.</string>
+    <string name="files_invalid_path">Invalid path. Paths must stay inside the project root.</string>
+    <string name="files_content_matches">%1$d content match(es)</string>
+
+    <!-- Editor -->
+    <string name="editor_no_file_title">No file open</string>
+    <string name="editor_no_file_body">Select a file from the Files panel to inspect and edit it with syntax highlighting and undo.</string>
+    <string name="editor_saved_toast">Saved to project and recorded in History.</string>
+    <string name="editor_binary_notice">Binary or unsupported file cannot be edited as text.</string>
+    <string name="editor_lines_label">%1$d lines</string>
+
+    <!-- History -->
+    <string name="history_title">Change History</string>
+    <string name="history_empty_title">No recorded changes</string>
+    <string name="history_empty_body">Every approved AI edit, manual save, revert, and GitHub pull is recorded here with its diff.</string>
+    <string name="history_revert_title">Revert change?</string>
+    <string name="history_revert_message">Restore “%1$s” to its state before this %2$s change? This action is also recorded in History.</string>
+    <string name="history_reverted">Reverted “%1$s”.</string>
+    <string name="history_source_ai">AI</string>
+    <string name="history_source_user">User</string>
+    <string name="history_source_github">GitHub</string>
+    <string name="history_action_create">Create</string>
+    <string name="history_action_edit">Edit</string>
+    <string name="history_action_delete">Delete</string>
+    <string name="history_action_revert">Revert</string>
+    <string name="history_action_pull">Pull</string>
+    <string name="history_action_save">Save</string>
+
+    <!-- Build Console & Preview -->
+    <string name="build_title">Build Console</string>
+    <string name="build_unavailable_title">On-device builds are not available yet</string>
+    <string name="build_unavailable_body">Corbel defines a BuildRunner interface, but no Gradle compiler or APK packaging backend is implemented yet. Corbel never fakes build output, logs, or APK artifacts.</string>
+    <string name="build_runner_contract">Interface: BuildRunner (UnimplementedBuildRunner)</string>
+    <string name="build_current_workaround">Use GitHub Sync to commit and push your changes, then build on your workstation or CI workflow.</string>
+    <string name="preview_title">Preview</string>
+    <string name="preview_unavailable_title">Live preview is not available yet</string>
+    <string name="preview_unavailable_body">Interactive app rendering requires an implemented build and runtime host. No simulated preview is shown.</string>
+
+    <!-- Providers -->
+    <string name="providers_title">Providers &amp; API Keys</string>
+    <string name="providers_byok_note">Keys are encrypted with an Android Keystore AES-256-GCM key and stored only as ciphertext in DataStore. No built-in keys or Firebase AI are included.</string>
+    <string name="providers_api_key">API key</string>
+    <string name="providers_api_key_saved">Encrypted key saved</string>
+    <string name="providers_api_key_hint">Paste your API key…</string>
+    <string name="providers_base_url">Base URL</string>
+    <string name="providers_allow_http_local">Allow plain HTTP for local address only</string>
+    <string name="providers_allow_http_note">Permits http:// only for localhost, 127.0.0.1, 10.0.2.2, or private LAN hosts. Public URLs always require HTTPS.</string>
+    <string name="providers_test_connection">Test connection</string>
+    <string name="providers_fetch_models">Load models</string>
+    <string name="providers_custom_model">Custom model ID</string>
+    <string name="providers_custom_model_hint">Type any model ID manually…</string>
+    <string name="providers_use_model">Use</string>
+    <string name="providers_set_default">Set as default</string>
+    <string name="providers_default_badge">Default</string>
+    <string name="providers_models_loaded">%1$d models loaded from API</string>
+    <string name="providers_connection_ok">Connection verified (%1$d ms)</string>
+    <string name="providers_no_models">No models loaded yet. Fetch from API or type a model ID manually.</string>
+    <string name="provider_anthropic">Anthropic</string>
+    <string name="provider_openai">OpenAI</string>
+    <string name="provider_gemini">Google Gemini</string>
+    <string name="provider_openai_compat">OpenAI-compatible</string>
+    <string name="providers_save_key">Save key</string>
+    <string name="providers_clear_key">Clear key</string>
+    <string name="providers_key_cleared">API key removed from Keystore storage.</string>
+    <string name="providers_selected_model">Active model: %1$s</string>
+
+    <!-- GitHub -->
+    <string name="github_title">GitHub</string>
+    <string name="github_token_section">Fine-grained Personal Access Token</string>
+    <string name="github_token_note">Limit the token to chosen repositories with Contents: Read and write. Encrypted with Android Keystore AES-256-GCM.</string>
+    <string name="github_token_hint">github_pat_…</string>
+    <string name="github_verify_token">Verify token</string>
+    <string name="github_signed_in_as">Signed in as @%1$s</string>
+    <string name="github_repos_title">Repositories</string>
+    <string name="github_load_repos">Load repositories</string>
+    <string name="github_empty_repo">Empty repository</string>
+    <string name="github_import">Import</string>
+    <string name="github_sync_title">GitHub Sync</string>
+    <string name="github_not_linked">This project is not linked to a GitHub repository yet.</string>
+    <string name="github_link_prompt">Link a repository when creating a project, or select one below.</string>
+    <string name="github_changed_files">Local changes</string>
+    <string name="github_no_changes">Working tree matches last synced snapshot.</string>
+    <string name="github_commit_message">Commit message</string>
+    <string name="github_pull">Pull</string>
+    <string name="github_push">Commit &amp; Push</string>
+    <string name="github_push_confirm_title">Push commit to GitHub?</string>
+    <string name="github_push_confirm_body">Push %1$d changed file(s) to %2$s (%3$s). Corbel checks the remote HEAD first and never force pushes.</string>
+    <string name="github_pull_confirm_title">Pull remote changes?</string>
+    <string name="github_pull_confirm_body">Pulling %1$s (%2$s) will update local files. Unpushed local modifications to matching files will be flagged and recorded in History.</string>
+    <string name="github_remote_ahead">Remote branch has new commits. Pull first before pushing (force push is disabled).</string>
+    <string name="github_push_success">Pushed commit %1$s to %2$s.</string>
+    <string name="github_pull_success">Pulled %1$d file(s) from %2$s.</string>
+    <string name="github_up_to_date">Already up to date with remote.</string>
+    <string name="github_first_file_notice">Empty repository: the first file will be created via Contents API before using the Git Data API.</string>
+    <string name="github_select_branch">Select branch</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_lang_en">English (LTR)</string>
+    <string name="settings_lang_fa">فارسی (RTL)</string>
+    <string name="settings_security">Security</string>
+    <string name="settings_sec_keystore">Keystore AES-256-GCM encryption for all API keys and GitHub token</string>
+    <string name="settings_sec_backup">Cloud backup disabled (allowBackup=false)</string>
+    <string name="settings_sec_https">HTTPS enforced globally; plain HTTP only allowed for explicit local addresses</string>
+    <string name="settings_sec_sandbox">Project files sandboxed with canonical path traversal rejection</string>
+    <string name="settings_sec_nolog">Secrets and HTTP auth headers are never logged</string>
+    <string name="settings_about">About Corbel</string>
+    <string name="settings_version">Version %1$s</string>
+    <string name="settings_about_body">Corbel is an open-protocol, bring-your-own-key developer workspace for Android. No locked-in model provider, no telemetry, no fake builds.</string>
+
+    <!-- Errors -->
+    <string name="error_auth">Authentication failed (check your API key or token permissions).</string>
+    <string name="error_rate_limit">Rate limit reached. Wait a moment and retry.</string>
+    <string name="error_rate_limit_retry">Rate limit reached. Retry in %1$d seconds.</string>
+    <string name="error_overloaded">Provider service is temporarily overloaded. Try again shortly.</string>
+    <string name="error_region">This provider is not available in your current region or network.</string>
+    <string name="error_token_limit">Request exceeded the model context or token limit.</string>
+    <string name="error_no_network">No network connection or request timed out.</string>
+    <string name="error_insecure_url">Blocked plain HTTP URL. Use HTTPS, or enable local HTTP for a loopback/LAN address.</string>
+    <string name="error_cancelled">Request was cancelled.</string>
+    <string name="error_invalid_response">Received an unexpected response from the server.</string>
+</resources>

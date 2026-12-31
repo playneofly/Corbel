@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Corbel</string>
+    <string name="app_tagline">محیط مهندسی نرم‌افزار با هوش مصنوعی</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">خانه</string>
+    <string name="nav_projects">پروژه‌ها</string>
+    <string name="nav_providers">ارائه‌دهندگان</string>
+    <string name="nav_github">گیت‌هاب</string>
+    <string name="nav_settings">تنظیمات</string>
+
+    <!-- Common -->
+    <string name="action_new_project">پروژه جدید</string>
+    <string name="action_create">ایجاد</string>
+    <string name="action_save">ذخیره</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_rename">تغییر نام</string>
+    <string name="action_approve">تأیید</string>
+    <string name="action_reject">رد</string>
+    <string name="action_revert">بازگردانی</string>
+    <string name="action_retry">تلاش مجدد</string>
+    <string name="action_back">بازگشت</string>
+    <string name="action_close">بستن</string>
+    <string name="action_search">جست‌وجو</string>
+    <string name="action_open">باز کردن</string>
+    <string name="action_confirm">تأیید</string>
+    <string name="action_clear">پاک کردن</string>
+    <string name="action_refresh">به‌روزرسانی</string>
+    <string name="action_stop">توقف</string>
+    <string name="action_send">ارسال</string>
+    <string name="action_copy">کپی</string>
+    <string name="action_undo">واگرد</string>
+    <string name="action_redo">ازنو</string>
+    <string name="status_saved">ذخیره شد</string>
+    <string name="status_unsaved">ذخیره‌نشده</string>
+    <string name="status_loading">در حال بارگذاری…</string>
+    <string name="status_connected">متصل</string>
+    <string name="status_not_configured">کلید تنظیم نشده</string>
+
+    <!-- Home -->
+    <string name="home_recent_projects">پروژه‌های اخیر</string>
+    <string name="home_no_projects_title">هنوز پروژه‌ای ندارید</string>
+    <string name="home_no_projects_body">یک فضای کاری جدید بسازید یا یک مخزن گیت‌هاب وارد کنید تا با کلید اختصاصی خود شروع کنید.</string>
+    <string name="home_quick_setup">پیکربندی محیط</string>
+    <string name="home_ai_provider_label">ارائه‌دهنده هوش مصنوعی</string>
+    <string name="home_github_label">توکن گیت‌هاب</string>
+    <string name="home_build_runner_label">اجراگر بیلد</string>
+    <string name="home_build_unavailable">در دسترس نیست</string>
+    <string name="home_github_configured">تنظیم شده</string>
+    <string name="home_github_missing">متصل نیست</string>
+    <string name="home_files_count">%1$d فایل</string>
+    <string name="home_changes_count">%1$d تغییر</string>
+    <string name="home_view_all">مشاهده همه</string>
+
+    <!-- Projects -->
+    <string name="projects_title">پروژه‌ها</string>
+    <string name="projects_search_hint">جست‌وجوی پروژه…</string>
+    <string name="projects_empty">پروژه‌ای یافت نشد.</string>
+    <string name="projects_delete_title">پروژه حذف شود؟</string>
+    <string name="projects_delete_message">پروژه «%1$s»، فایل‌های محلی، گفت‌وگوها و تاریخچه تغییرات آن به‌صورت دائمی از این دستگاه حذف می‌شوند.</string>
+    <string name="new_project_title">پروژه جدید</string>
+    <string name="new_project_name">نام پروژه</string>
+    <string name="new_project_description">توضیحات</string>
+    <string name="new_project_language">زبان</string>
+    <string name="new_project_framework">فریم‌ورک</string>
+    <string name="new_project_github_optional">درون‌ریزی از گیت‌هاب (اختیاری)</string>
+    <string name="new_project_github_none">شروع با فایل‌های اولیه محلی</string>
+    <string name="new_project_pick_repo">انتخاب مخزن</string>
+    <string name="new_project_branch">شاخه (Branch)</string>
+    <string name="new_project_name_required">نام پروژه را وارد کنید.</string>
+    <string name="new_project_importing">در حال درون‌ریزی مخزن…</string>
+    <string name="project_status_local">فقط محلی</string>
+
+    <!-- Workspace -->
+    <string name="workspace_tab_chat">گفت‌وگو</string>
+    <string name="workspace_tab_files">فایل‌ها</string>
+    <string name="workspace_tab_editor">ویرایشگر</string>
+    <string name="workspace_menu_history">تاریخچه</string>
+    <string name="workspace_menu_build">کنسول بیلد</string>
+    <string name="workspace_menu_preview">پیش‌نمایش</string>
+    <string name="workspace_menu_github">همگام‌سازی گیت‌هاب</string>
+    <string name="workspace_chat_placeholder">تغییری را توضیح دهید، بررسی فایل بخواهید یا ریفکتور درخواست کنید…</string>
+    <string name="workspace_no_provider_title">ابتدا یک ارائه‌دهنده متصل کنید</string>
+    <string name="workspace_no_provider_body">Corbel از کلید API اختصاصی شما استفاده می‌کند. Anthropic، OpenAI، Google Gemini یا یک آدرس سازگار با OpenAI را در بخش ارائه‌دهندگان تنظیم کنید.</string>
+    <string name="workspace_configure_provider">تنظیم ارائه‌دهندگان</string>
+    <string name="workspace_new_session">گفت‌وگوی جدید</string>
+    <string name="workspace_select_model">انتخاب مدل</string>
+    <string name="workspace_no_model">مدلی انتخاب نشده</string>
+    <string name="workspace_chat_empty">از Corbel بخواهید فایل‌های این پروژه را بررسی، جست‌وجو، ایجاد یا ویرایش کند. همه نوشتن‌ها ابتدا به‌صورت diff برای تأیید شما نمایش داده می‌شوند.</string>
+    <string name="workspace_tool_call">اجرای ابزار</string>
+    <string name="workspace_tool_running">در حال اجرا…</string>
+    <string name="workspace_tool_done">انجام شد</string>
+    <string name="workspace_tool_rejected">رد شد</string>
+    <string name="workspace_tool_error">خطا</string>
+    <string name="workspace_pending_write">پیشنهاد تغییر فایل</string>
+    <string name="workspace_pending_create">پیشنهاد ایجاد فایل جدید</string>
+    <string name="workspace_pending_delete">تأیید حذف فایل</string>
+    <string name="workspace_pending_delete_body">هوش مصنوعی درخواست حذف دائمی این فایل را داده است. برای ادامه تأیید کنید یا برای نگه‌داشتن فایل رد کنید.</string>
+    <string name="workspace_iteration_limit">به سقف ۱۵ تکرار ابزار رسیدیم. تغییرات را بررسی کنید یا برای ادامه پیام جدید بفرستید.</string>
+    <string name="workspace_streaming">در حال دریافت…</string>
+    <string name="workspace_cancelled">تولید پاسخ متوقف شد.</string>
+    <string name="workspace_applied_badge">اعمال شد</string>
+    <string name="workspace_rejected_badge">رد شد</string>
+    <string name="workspace_tokens_used">توکن‌ها: %1$d ورودی / %2$d خروجی</string>
+    <string name="workspace_edit_approval_note">هیچ تغییری پیش از تأیید شما روی دیسک نوشته نمی‌شود.</string>
+
+    <!-- Files -->
+    <string name="files_search_hint">جست‌وجوی فایل یا متن…</string>
+    <string name="files_new_file">فایل جدید</string>
+    <string name="files_new_folder">پوشه جدید</string>
+    <string name="files_empty">این پوشه خالی است.</string>
+    <string name="files_path_label">مسیر نسبی</string>
+    <string name="files_rename_label">نام جدید</string>
+    <string name="files_delete_title">«%1$s» حذف شود؟</string>
+    <string name="files_delete_message">این مورد از حافظه محلی پروژه حذف و در تاریخچه ثبت می‌شود.</string>
+    <string name="files_invalid_path">مسیر نامعتبر است. مسیرها باید داخل ریشه پروژه بمانند.</string>
+    <string name="files_content_matches">%1$d نتیجه در محتوا</string>
+
+    <!-- Editor -->
+    <string name="editor_no_file_title">فایلی باز نیست</string>
+    <string name="editor_no_file_body">برای بررسی و ویرایش با هایلایت نحو و واگرد، یک فایل از بخش فایل‌ها انتخاب کنید.</string>
+    <string name="editor_saved_toast">در پروژه ذخیره و در تاریخچه ثبت شد.</string>
+    <string name="editor_binary_notice">فایل باینری یا پشتیبانی‌نشده به‌صورت متن قابل ویرایش نیست.</string>
+    <string name="editor_lines_label">%1$d خط</string>
+
+    <!-- History -->
+    <string name="history_title">تاریخچه تغییرات</string>
+    <string name="history_empty_title">تغییری ثبت نشده است</string>
+    <string name="history_empty_body">تمام ویرایش‌های تأییدشده هوش مصنوعی، ذخیره‌های دستی، بازگردانی‌ها و pullهای گیت‌هاب همراه diff اینجا ثبت می‌شوند.</string>
+    <string name="history_revert_title">تغییر بازگردانی شود؟</string>
+    <string name="history_revert_message">فایل «%1$s» به حالت پیش از این تغییر %2$s بازگردد؟ این عملیات نیز در تاریخچه ثبت می‌شود.</string>
+    <string name="history_reverted">«%1$s» بازگردانی شد.</string>
+    <string name="history_source_ai">هوش مصنوعی</string>
+    <string name="history_source_user">کاربر</string>
+    <string name="history_source_github">گیت‌هاب</string>
+    <string name="history_action_create">ایجاد</string>
+    <string name="history_action_edit">ویرایش</string>
+    <string name="history_action_delete">حذف</string>
+    <string name="history_action_revert">بازگردانی</string>
+    <string name="history_action_pull">دریافت</string>
+    <string name="history_action_save">ذخیره</string>
+
+    <!-- Build Console & Preview -->
+    <string name="build_title">کنسول بیلد</string>
+    <string name="build_unavailable_title">بیلد روی دستگاه هنوز در دسترس نیست</string>
+    <string name="build_unavailable_body">Corbel رابط BuildRunner را تعریف کرده است، اما هنوز هیچ بک‌اند کامپایل Gradle یا ساخت APK پیاده‌سازی نشده است. Corbel هرگز لاگ یا APK جعلی نمایش نمی‌دهد.</string>
+    <string name="build_runner_contract">رابط: BuildRunner (UnimplementedBuildRunner)</string>
+    <string name="build_current_workaround">از همگام‌سازی گیت‌هاب برای commit و push استفاده کنید و روی سیستم خود یا CI بیلد بگیرید.</string>
+    <string name="preview_title">پیش‌نمایش</string>
+    <string name="preview_unavailable_title">پیش‌نمایش زنده هنوز در دسترس نیست</string>
+    <string name="preview_unavailable_body">نمایش تعاملی برنامه نیازمند پیاده‌سازی سیستم بیلد و اجراگر است. هیچ پیش‌نمایش شبیه‌سازی‌شده‌ای نمایش داده نمی‌شود.</string>
+
+    <!-- Providers -->
+    <string name="providers_title">ارائه‌دهندگان و کلیدهای API</string>
+    <string name="providers_byok_note">کلیدها با کلید AES-256-GCM در Android Keystore رمزنگاری شده و فقط به‌صورت متن رمزشده در DataStore ذخیره می‌شوند. هیچ کلید داخلی یا Firebase AI وجود ندارد.</string>
+    <string name="providers_api_key">کلید API</string>
+    <string name="providers_api_key_saved">کلید رمزشده ذخیره شده است</string>
+    <string name="providers_api_key_hint">کلید API خود را جای‌گذاری کنید…</string>
+    <string name="providers_base_url">آدرس پایه (Base URL)</string>
+    <string name="providers_allow_http_local">اجازه HTTP ساده فقط برای آدرس محلی</string>
+    <string name="providers_allow_http_note">http:// فقط برای localhost، 127.0.0.1، 10.0.2.2 یا آدرس‌های شبکه محلی مجاز می‌شود. آدرس‌های عمومی همیشه به HTTPS نیاز دارند.</string>
+    <string name="providers_test_connection">آزمایش اتصال</string>
+    <string name="providers_fetch_models">بارگذاری مدل‌ها</string>
+    <string name="providers_custom_model">شناسه مدل دلخواه</string>
+    <string name="providers_custom_model_hint">شناسه هر مدلی را دستی بنویسید…</string>
+    <string name="providers_use_model">استفاده</string>
+    <string name="providers_set_default">انتخاب به‌عنوان پیش‌فرض</string>
+    <string name="providers_default_badge">پیش‌فرض</string>
+    <string name="providers_models_loaded">%1$d مدل از API بارگذاری شد</string>
+    <string name="providers_connection_ok">اتصال تأیید شد (%1$d میلی‌ثانیه)</string>
+    <string name="providers_no_models">هنوز مدلی بارگذاری نشده. از API بگیرید یا دستی وارد کنید.</string>
+    <string name="provider_anthropic">Anthropic</string>
+    <string name="provider_openai">OpenAI</string>
+    <string name="provider_gemini">Google Gemini</string>
+    <string name="provider_openai_compat">سازگار با OpenAI</string>
+    <string name="providers_save_key">ذخیره کلید</string>
+    <string name="providers_clear_key">حذف کلید</string>
+    <string name="providers_key_cleared">کلید API از حافظه امن حذف شد.</string>
+    <string name="providers_selected_model">مدل فعال: %1$s</string>
+
+    <!-- GitHub -->
+    <string name="github_title">گیت‌هاب</string>
+    <string name="github_token_section">توکن دسترسی شخصی محدود (Fine-grained PAT)</string>
+    <string name="github_token_note">دسترسی توکن را به مخازن دلخواه با مجوز Contents: Read and write محدود کنید. با AES-256-GCM در Android Keystore رمزنگاری می‌شود.</string>
+    <string name="github_token_hint">github_pat_…</string>
+    <string name="github_verify_token">بررسی توکن</string>
+    <string name="github_signed_in_as">متصل به @%1$s</string>
+    <string name="github_repos_title">مخازن</string>
+    <string name="github_load_repos">بارگذاری مخازن</string>
+    <string name="github_empty_repo">مخزن خالی</string>
+    <string name="github_import">درون‌ریزی</string>
+    <string name="github_sync_title">همگام‌سازی گیت‌هاب</string>
+    <string name="github_not_linked">این پروژه هنوز به مخزن گیت‌هابی متصل نیست.</string>
+    <string name="github_link_prompt">هنگام ایجاد پروژه مخزن را انتخاب کنید یا از پایین متصل نمایید.</string>
+    <string name="github_changed_files">تغییرات محلی</string>
+    <string name="github_no_changes">فایل‌های محلی با آخرین همگام‌سازی یکسان هستند.</string>
+    <string name="github_commit_message">پیام کامیت</string>
+    <string name="github_pull">Pull</string>
+    <string name="github_push">Commit &amp; Push</string>
+    <string name="github_push_confirm_title">ارسال کامیت به گیت‌هاب؟</string>
+    <string name="github_push_confirm_body">%1$d فایل تغییریافته به %2$s (%3$s) ارسال می‌شود. Corbel ابتدا HEAD سرور را بررسی می‌کند و هرگز force push نمی‌زند.</string>
+    <string name="github_pull_confirm_title">دریافت تغییرات از سرور؟</string>
+    <string name="github_pull_confirm_body">دریافت از %1$s (%2$s) فایل‌های محلی را به‌روزرسانی می‌کند و تغییرات در تاریخچه ثبت می‌شوند.</string>
+    <string name="github_remote_ahead">شاخه سرور کامیت‌های جدیدتری دارد. پیش از ارسال، ابتدا Pull بگیرید (force push غیرفعال است).</string>
+    <string name="github_push_success">کامیت %1$s به %2$s ارسال شد.</string>
+    <string name="github_pull_success">%1$d فایل از %2$s دریافت شد.</string>
+    <string name="github_up_to_date">همگام با آخرین نسخه سرور است.</string>
+    <string name="github_first_file_notice">مخزن خالی: نخستین فایل ابتدا از طریق Contents API ساخته می‌شود و سپس از Git Data API استفاده خواهد شد.</string>
+    <string name="github_select_branch">انتخاب شاخه</string>
+
+    <!-- Settings -->
+    <string name="settings_title">تنظیمات</string>
+    <string name="settings_appearance">ظاهر</string>
+    <string name="settings_theme_dark">تیره</string>
+    <string name="settings_theme_light">روشن</string>
+    <string name="settings_theme_system">مطابق سیستم</string>
+    <string name="settings_language">زبان</string>
+    <string name="settings_lang_en">English (LTR)</string>
+    <string name="settings_lang_fa">فارسی (RTL)</string>
+    <string name="settings_security">امنیت</string>
+    <string name="settings_sec_keystore">رمزنگاری AES-256-GCM با Android Keystore برای تمام کلیدها و توکن گیت‌هاب</string>
+    <string name="settings_sec_backup">پشتیبان‌گیری ابری غیرفعال است (allowBackup=false)</string>
+    <string name="settings_sec_https">HTTPS سراسری اجباری است؛ HTTP ساده فقط برای آدرس‌های محلی مجاز می‌شود</string>
+    <string name="settings_sec_sandbox">فایل‌های پروژه با بررسی مسیر کانونی در پوشه اختصاصی ایزوله شده‌اند</string>
+    <string name="settings_sec_nolog">کلیدها و هدرهای احراز هویت هرگز لاگ نمی‌شوند</string>
+    <string name="settings_about">درباره Corbel</string>
+    <string name="settings_version">نسخه %1$s</string>
+    <string name="settings_about_body">Corbel یک فضای کاری متن‌باز و بدون وابستگی به ارائه‌دهنده خاص برای اندروید است. بدون تله‌متری و بدون بیلد جعلی.</string>
+
+    <!-- Errors -->
+    <string name="error_auth">احراز هویت ناموفق بود (کلید API یا مجوز توکن را بررسی کنید).</string>
+    <string name="error_rate_limit">سقف درخواست‌ها پر شده است. کمی صبر کنید و دوباره تلاش کنید.</string>
+    <string name="error_rate_limit_retry">سقف درخواست‌ها پر شده است. پس از %1$d ثانیه دوباره تلاش کنید.</string>
+    <string name="error_overloaded">سرویس ارائه‌دهنده موقتاً شلوغ است. کمی بعد دوباره تلاش کنید.</string>
+    <string name="error_region">این ارائه‌دهنده در منطقه یا شبکه فعلی شما در دسترس نیست.</string>
+    <string name="error_token_limit">حجم درخواست از سقف توکن یا کانتکست مدل فراتر رفت.</string>
+    <string name="error_no_network">اتصال اینترنت برقرار نیست یا زمان درخواست به پایان رسید.</string>
+    <string name="error_insecure_url">آدرس HTTP ساده مسدود شد. از HTTPS استفاده کنید یا HTTP محلی را برای آدرس داخلی فعال نمایید.</string>
+    <string name="error_cancelled">درخواست لغو شد.</string>
+    <string name="error_invalid_response">پاسخ غیرمنتظره‌ای از سرور دریافت شد.</string>
+</resources>
